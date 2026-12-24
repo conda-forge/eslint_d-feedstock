@@ -1,5 +1,5 @@
 context:
-  version: "15.1.1"
+  version: "15.1.2"
 
 package:
   name: eslint_d
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/eslint_d/-/eslint_d-${{ version }}.tgz
-  sha256: 41e3aa6e49daa1659e09565870160bd1b30bc63e63bb2c167c7ce06799245fcf
+  sha256: 7886f3d08c71b76a146e51fbf2de2857a4db7d6efc844e2360f7cf47a11c103a
 
 build:
   number: 0
